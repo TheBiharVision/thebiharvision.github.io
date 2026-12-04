@@ -2,6 +2,27 @@
   "_dataset": "LIVE — generated from YouTube Data API v3",
   "episodes": [
     {
+      "id": "hQ4RkmQCgxs",
+      "slug": "dynamic-star-chandan-chanchal-ft-deepak-dildar",
+      "title": "dynamic star chandan chanchal ft deepak dildar",
+      "description": "",
+      "youtubeVideoId": "hQ4RkmQCgxs",
+      "youtubeUrl": "https://www.youtube.com/watch?v=hQ4RkmQCgxs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/hQ4RkmQCgxs/maxresdefault.jpg",
+      "publishedAt": "2026-12-03",
+      "duration": "PT45S",
+      "durationDisplay": null,
+      "host": "Alok Prasad",
+      "guests": [],
+      "topics": [],
+      "chapters": [],
+      "transcript": null,
+      "sources": [],
+      "featured": false,
+      "seoTitle": "dynamic star chandan chanchal ft deepak dildar | The Bihar Vision",
+      "seoDescription": ""
+    },
+    {
       "id": "N74d6bcK_U4",
       "slug": "mahi-shirvastav-and-goldi-yadav-jodi-for-hit-song",
       "title": "mahi shirvastav and goldi yadav jodi for hit song",
